@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: travelmemory-frontend
+  labels:
+    app: travelmemory-frontend
+spec:
+  type: LoadBalancer
+  selector:
+    app: travelmemory-frontend
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80
+      targetPort: http
