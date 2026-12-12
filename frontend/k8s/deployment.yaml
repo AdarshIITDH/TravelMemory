@@ -18,7 +18,7 @@ spec:
         - name: frontend
           # Replace this with the image you push to Docker Hub / ACR / GHCR.
           # Example: myregistry.azurecr.io/travelmemory-frontend:v1
-          image: adarsh321/frontend_service_adarsh:latest
+          image: adarsh321/frontend_service_adarsh:$(Build.BuildId)
           imagePullPolicy: Always
           ports:
             - name: http
